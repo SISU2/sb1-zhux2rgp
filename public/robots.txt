@@ -1,0 +1,16 @@
+# Robots.txt for Your Invoice - Kostenloser Rechnungsgenerator
+
+User-agent: *
+Allow: /
+Allow: /app
+
+# Block sensitive areas (if any in the future)
+Disallow: /api/
+Disallow: /admin/
+Disallow: /*.json$
+
+# Sitemap location
+Sitemap: https://your-invoice-vollst-cpfq.bolt.host/sitemap.xml
+
+# Crawl delay (optional, helps with server load)
+Crawl-delay: 1
